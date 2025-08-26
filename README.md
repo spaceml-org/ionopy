@@ -1,2 +1,2 @@
 # ionopy
-Ionosphere Forecasting with Time-Fusion Transformers
+Data-Driven Ionosphere Forecasting with Time-Fusion Transformers
