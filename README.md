@@ -31,7 +31,8 @@ This work is the research product of FDL-X Heliolab a public/private partnership
 
 
 Ionosphere Team 2025:
-__Team:__ Linnea Wolniewicz, Halil Kelebek, Simone Mestici, Michael Vergalla
+
+__Researchers:__ Linnea Wolniewicz, Halil Kelebek, Simone Mestici, Michael Vergalla
 
 __Faculty:__ Giacomo Acciarini, Atilim Gunes Baydin, Tom Berger, Frank Soboczencki 
 
