@@ -1,0 +1,21 @@
+name: ionopy
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python
+  - pip
+  - matplotlib
+  - jupyter
+  - pytorch
+  - scikit-learn
+  - pandas
+  - pytables
+  - tqdm
+  - pyfiglet
+  - termcolor
+  - wandb
+  - netcdf4
+  - cftime
+  - pip:
+    - tft-torch 
