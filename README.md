@@ -35,7 +35,7 @@ If you would like to learn more about or cite the techniques Ionopy uses, please
   title        = {Forecasting the Ionosphere from Sparse GNSS Data with Temporal-Fusion Transformers},
   author       = {Acciarini, Giacomo and Mestici, Simone and Kelebek, Halil and Wolniewicz, Linnea and Vergalla, Michael and Guhathakurta, Madhulika and Rebbapragada, Umaa and Poduval, Bala and Baydin, At{\i}l{\i}m G{\"u}ne{\c{s}} and Soboczenski, Frank},
   year         = {2025},
-  booktitle = {Workshop on Machine Learning and the Physical Sciences (NeurIPS 2025), San Diego Convention Center, US}
+  booktitle    = {Workshop on Machine Learning and the Physical Sciences (NeurIPS 2025), San Diego Convention Center, US},
   eprint       = {2509.00631}
 }
 ```
