@@ -28,16 +28,15 @@ python train.py --batch_size 32
 
 If you would like to learn more about or cite the techniques Ionopy uses, please see the following paper:
 
-* Giacomo Acciarini, Simone Mestici, Halil Kelebek, Linnea Wolniewicz, Michael Vergalla, Madhulika Guhathakurta, Umaa Rebbapragada, Bala Poduval, Atılım Güneş Baydin, Frank Soboczenski. 2025. "[Forecasting the Ionosphere from Sparse GNSS Data with Temporal-Fusion Transformers](https://www.arxiv.org/abs/2509.00631)".
+* Giacomo Acciarini, Simone Mestici, Halil Kelebek, Linnea Wolniewicz, Michael Vergalla, Madhulika Guhathakurta, Umaa Rebbapragada, Bala Poduval, Atılım Güneş Baydin, Frank Soboczenski. 2025. "[Forecasting the Ionosphere from Sparse GNSS Data with Temporal-Fusion Transformers](https://www.arxiv.org/abs/2509.00631)." In Workshop on Machine Learning and the Physical Sciences (NeurIPS 2025), San Diego Convention Center, the United States.
 
 ```bibtex
-@misc{acciarini2025forecasting,
+@inproceedings{acciarini2025forecasting,
   title        = {Forecasting the Ionosphere from Sparse GNSS Data with Temporal-Fusion Transformers},
   author       = {Acciarini, Giacomo and Mestici, Simone and Kelebek, Halil and Wolniewicz, Linnea and Vergalla, Michael and Guhathakurta, Madhulika and Rebbapragada, Umaa and Poduval, Bala and Baydin, At{\i}l{\i}m G{\"u}ne{\c{s}} and Soboczenski, Frank},
   year         = {2025},
-  eprint       = {2509.00631},
-  archivePrefix= {arXiv},
-  primaryClass = {cs.LG}
+  booktitle = {Workshop on Machine Learning and the Physical Sciences (NeurIPS 2025), San Diego Convention Center, US}
+  eprint       = {2509.00631}
 }
 ```
 
